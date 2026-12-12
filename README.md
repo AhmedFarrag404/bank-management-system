@@ -1,8 +1,6 @@
-# bank-management-system
-A C# bank management application with a GUI, built on logic first developed in a console app. The interface was created with Claude's assistance, and I reviewed and understood how it works.
 # Bank Management System
 
-A C# Windows Forms application for managing bank clients, users, and transactions. It includes operations such as deposits, withdrawals, and transfers, along with currency tools.
+A C# Windows Forms application for managing bank clients, users, and transactions. It supports deposits, withdrawals, transfers, and currency tools.
 
 The application logic was first developed as a console app. The GUI was created with Claude's assistance, and I reviewed and understood how it works.
 
