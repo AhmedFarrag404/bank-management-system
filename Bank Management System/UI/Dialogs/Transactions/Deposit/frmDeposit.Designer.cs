@@ -113,7 +113,7 @@
             label3.Name = "label3";
             label3.Size = new Size(44, 15);
             label3.TabIndex = 4;
-            label3.Text = "Amont";
+            label3.Text = "Amount";
             // 
             // lblClientInfo
             // 
