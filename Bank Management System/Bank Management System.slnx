@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BankBusinessLayer/BankBusinessLayer.csproj" />
+  <Project Path="../BankDataAccessLayer/BankDataAccessLayer.csproj" />
+  <Project Path="Bank Management System.csproj" />
+</Solution>
